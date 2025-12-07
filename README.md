@@ -12,4 +12,14 @@ _CHange the .env file and update you DB credentials
 - npm run start
 
 ## DOCKER INSTALLATIONS
+  - Install Docker
+  - Start postgres
+    - docker run -e POSTGRES_PASSWORD=tanush -d -p 5432:5432 postgres
+  - Build the image - 'docker build -t user-project'
+  - Start the image - 'docker run -p 3000:3000 userPorject
 
+
+## DOCKER COMPOSE
+
+ - Install docker, docker-compse
+ - RUN 'docker-compose up'
